@@ -1,0 +1,19 @@
+{
+    "name": "provalia/facturation",
+    "description": "Module de facturation Provalia (projet pédagogique S2-TP2, défauts volontaires)",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "ext-pdo": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": { "Provalia\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "Provalia\\Tests\\": "tests/" }
+    }
+}
